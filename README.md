@@ -1,2 +1,0 @@
-# .github
-profile/README.md
