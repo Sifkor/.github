@@ -9,6 +9,6 @@ What we are working on:
 
 Public repositories are not out yet. We are talking to EU IT integrators and security teams first to lock down the scope of the initial release.
 
-Site: https://sifkor.eu
-Integrators: partners@sifkor.eu
-Security: security@sifkor.eu
+- Site: https://sifkor.eu
+- Integrators: partners@sifkor.eu
+- Security: security@sifkor.eu
