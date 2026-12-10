@@ -1,18 +1,14 @@
-Local, offline-first security and data controls for European IT integrators and regulated organizations.
+Sifkor builds local-only AI and data security tools for EU infrastructure.
 
-## Core Principles (Zero-Trust-to-Vendor)
-- **Zero Telemetry:** No outbound phone-home, analytics, or silent license pings.
-- **Local Perimeter Only:** All inspection and redaction run inside the client's own infrastructure (air-gapped ready).
-- **Verifiable Code:** Open-core architecture with reproducible builds and transparent threat models.
+Everything runs inside the client's network (Docker or static Linux binary). No cloud proxies, no telemetry, no third-party APIs in the data path.
 
-## Focus Areas
-- Local PII & secret sanitization before data reaches external AI services
-- Outbound AI API / Shadow AI visibility without third-party cloud proxies
-- Guardrails and immutable audit logging for MCP servers and internal AI agents
+What we are working on:
+- local PII and metadata stripping before prompts or files leave the network
+- visibility into outbound LLM traffic and Shadow AI without SaaS relays
+- access controls and local audit logs for MCP servers and internal agents
 
-## Current Status
-We are currently conducting technical discovery with European IT integrators, MSPs, and compliance consultants to prioritize our first public open-core release.
+Public repositories are not out yet. We are talking to EU IT integrators and security teams first to lock down the scope of the initial release.
 
-- Website: [sifkor.eu](https://sifkor.eu)
-- Partner inquiries: `partners@sifkor.eu`
-- Security disclosures: `security@sifkor.eu`
+Site: https://sifkor.eu
+Integrators: partners@sifkor.eu
+Security: security@sifkor.eu
