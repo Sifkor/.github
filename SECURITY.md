@@ -1,10 +1,24 @@
-# Security
+# Security Policy
 
-To report a vulnerability in Sifkor code or infrastructure, email `security@sifkor.eu`.
-Do not open public GitHub issues for undisclosed bugs.
+## Reporting a Vulnerability
 
-Security metadata: https://sifkor.eu/.well-known/security.txt
+Do not open public GitHub issues for security vulnerabilities or suspected data exposure.
 
-We aim to acknowledge reports within 48 hours.
+Send reports directly to: `security@sifkor.eu`
 
-Note on network behavior: Sifkor tools are designed to run offline with no telemetry. Any undocumented outbound connection counts as a security bug.
+Canonical security contact: `https://sifkor.eu/.well-known/security.txt`
+
+Include the following in your report:
+- Affected component, configuration, or deployment pattern
+- Steps to reproduce or proof of concept
+- Assessed impact and environment details
+
+## Response Process
+
+- Initial acknowledgement within 48 hours.
+- Triage and remediation timeline shared directly with the reporter.
+- Coordinated disclosure after a verified fix is available.
+
+## Architecture Baseline
+
+All Sifkor reference modules and client deployments operate under an offline-first, zero-telemetry baseline with no external cloud callbacks.
