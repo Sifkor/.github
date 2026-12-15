@@ -1,25 +1,24 @@
 # Sifkor
 
-Turnkey on-premise AI infrastructure, local LLM/VLM document pipelines, PII sanitization, and egress controls for European networks.
+On-premise AI infrastructure and data security engineering for European networks.
 
-We operate as a back-office engineering partner for EU system integrators, MSPs, ERP/CRM integrators (Odoo, Zoho, Bitrix24), and GDPR/NIS2 consultancies.
+We work behind the scenes for EU system integrators, MSPs, ERP/CRM integrators (Odoo, Zoho, Bitrix24), and GDPR/NIS2 consultancies whose clients need local AI without sending documents to OpenAI, Google, or cloud proxies.
 
-## Core Deliverables
+## What we deploy
 
-- **Private Document AI (On-Premise LLM/VLM + RAG):** Internal staff web UI for PDFs, scans, and knowledge bases on client hardware or a dedicated EU server.
-- **PII & File Sanitization Gateway:** Local stripping of personal identifiers, IBANs, tax IDs, and hidden file metadata before prompts or files reach a model.
-- **Shadow AI & Egress Controls:** Network-level inspection and policy enforcement blocking unauthorized uploads to public AI tools, with local append-only audit logs.
-- **Agent & MCP Guardrails:** Sandboxed execution, explicit tool allowlists, JSON schema validation, and action logging for internal agents and MCP servers.
+- Internal document AI (local LLM/VLM + RAG) with a staff web UI for PDFs, scans, and company knowledge bases on client hardware or a dedicated EU server.
+- Local PII and file sanitization that strips personal identifiers, IBANs, tax IDs, and hidden metadata before files or prompts hit a model.
+- Shadow AI egress controls to block unauthorized uploads to public AI services, backed by local append-only audit logs.
+- Sandboxing, explicit tool allowlists, JSON schema checks, and action logs for internal agents and MCP servers.
 
-## Deployment Constraints
+## How it runs
 
-- **Runtime:** Hardened Docker containers or standalone Linux binaries. Air-gap capable.
-- **Telemetry:** None. No external AI APIs, cloud proxies, or license phone-home.
-- **Compliance:** Engineered for GDPR data minimization (incl. Art. 9), NIS2 technical controls, and EU AI Act audit logging.
-- **Documentation:** Reference architectures, hardware sizing matrices, and threat models are provided on request under NDA.
+Everything ships as hardened Docker containers or standalone Linux binaries. Deployments run on-premise or fully air-gapped — no telemetry, no outbound API calls, no license phone-home. Designed around GDPR (including Art. 9), NIS2 technical controls, and EU AI Act logging.
 
-## Links
+Reference architectures, hardware sizing tables, and threat models are shared on request under NDA.
 
-- Website & B2B Packages: https://sifkor.eu/
-- Partner Inquiries: partners@sifkor.eu
-- Security Policy: https://sifkor.eu/.well-known/security.txt
+## Contact
+
+- Site & B2B packages: https://sifkor.eu/
+- Partners: partners@sifkor.eu
+- Security: https://sifkor.eu/.well-known/security.txt
