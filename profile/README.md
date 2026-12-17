@@ -17,6 +17,12 @@ Everything ships as hardened Docker containers or standalone Linux binaries. Dep
 
 Reference architectures, hardware sizing tables, and threat models are shared on request under NDA.
 
+## Technical notes
+
+- [Securing MCP Servers & Internal Agents](https://sifkor.eu/notes/mcp-server-guardrails.html)
+- [On-Premise Document AI & GDPR Art. 9](https://sifkor.eu/notes/on-premise-document-ai-gdpr.html)
+- [Local PII & File Metadata Sanitization](https://sifkor.eu/notes/local-pii-sanitization-before-llm.html)
+
 ## Contact
 
 - Site & B2B packages: https://sifkor.eu/
