@@ -22,6 +22,7 @@ Reference architectures, hardware sizing tables, and threat models are shared on
 - [Securing MCP Servers & Internal Agents](https://sifkor.eu/notes/mcp-server-guardrails.html)
 - [On-Premise Document AI & GDPR Art. 9](https://sifkor.eu/notes/on-premise-document-ai-gdpr.html)
 - [Local PII & File Metadata Sanitization](https://sifkor.eu/notes/local-pii-sanitization-before-llm.html)
+- [Shadow AI & Egress Controls for NIS2 / EU AI Act](https://sifkor.eu/notes/shadow-ai-egress-controls-nis2.html)
 
 ## Contact
 
